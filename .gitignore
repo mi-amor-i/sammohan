@@ -1,0 +1,40 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Node
+node_modules/
+dist/
+build/
+.next/
+*.tsbuildinfo
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Data & models (large binaries)
+data/raw/*
+data/processed/*
+data/clips/*
+data/stems/*
+data/embeddings/*
+!data/**/.gitkeep
+*.onnx
+*.pt
+*.pth
+*.h5
+*.pkl
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.log
